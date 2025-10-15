@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">Pertemuan2_163</string>
+    <string name="judul_teks">"Gambar diatas adalah Gambar Keycaps "</string>
+    <string name="deskripsi">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Proin dictum metus ut metus mattis interdum. Proin placerat, quam efficitur iaculis vehicula, quam nibh porta nisl, hendrerit sodales leo leo et turpis. Cras ante nisl, imperdiet at ligula sit amet, dapibus imperdiet tellus. Quisque eget lobortis nisl, fermentum lacinia ligula. Aenean sagittis diam non odio posuere, vehicula dignissim odio commodo. Sed viverra laoreet arcu, nec dapibus nibh laoreet ut. Phasellus vestibulum non ligula vel fringilla. Vivamus elementum ac nulla sed semper. Nullam fermentum justo in est pellentesque tempus.</string>
+    <string name="deskripsiSingkat">Gambar keycaps</string>
+</resources>
